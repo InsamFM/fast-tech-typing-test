@@ -26,3 +26,4 @@ All Rights Reserved.
 No part of this project may be copied, modified,
 distributed, or resold without prior written
 permission from the copyright owner.
+<img width="1731" height="932" alt="image" src="https://github.com/user-attachments/assets/4ffd7949-d32d-4fba-b585-28b6de719949" />
